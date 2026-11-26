@@ -1,5 +1,5 @@
 # 💫 About Me:
-¡Hola! 👋 Soy Gerardo, tengo 22 años y estudie ingeniería en desarrollo de software. 💻 Me apasiona la programación y siempre tengo ganas de aprender cosas nuevas. 🚀 Mi enfoque actual está en dominar los fundamentos del desarrollo de software, pero siempre estoy abierto a nuevos desafíos y a ampliar mis conocimientos en diferentes áreas de la tecnología. 🌐<br><br>¡Echa un vistazo a mis proyectos y no dudes en contactarme si te gustaría colaborar! 🤝
+¡Hola! 👋 Soy Gerardo, tengo 23 años y estudie ingeniería en desarrollo de software. 💻 Me apasiona la programación y siempre tengo ganas de aprender cosas nuevas. 🚀 Mi enfoque actual está en dominar los fundamentos del desarrollo de software, pero siempre estoy abierto a nuevos desafíos y a ampliar mis conocimientos en diferentes áreas de la tecnología. 🌐<br><br>¡Echa un vistazo a mis proyectos y no dudes en contactarme si te gustaría colaborar! 🤝
 
 
 # 💻 Tech Stack:
